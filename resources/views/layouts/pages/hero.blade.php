@@ -87,7 +87,7 @@
         <source srcset="{{ asset('assets/img/banner-desktop-full.gif') }}" media="(min-width: 1200px)">
     
         <img src="{{asset('assets/img/bg.jpg')}}" alt="" data-aos="fade-in">
-    </picture>
+        </picture>
 
 
 

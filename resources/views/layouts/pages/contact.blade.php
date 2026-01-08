@@ -9,7 +9,7 @@
             <a href="" class="navbar-brand d-flex align-items-center m-0 p-0 d-lg-none">
                 <img src="{{asset('assets/img/logo-blue.png')}}" alt="Logo Infinity Kreator" > 
             </a>
-            <div class="nav-item dropdown">
+                    <div class="nav-item dropdown">
                         <!-- Bouton affichant la langue active -->
                         <a class="nav-link dropdown-toggle" href="javascript:;" id="langDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             <img id="currentFlag" src="{{asset('assets/img/fr.png')}}" alt="FR" style="width:20px; height:auto;"> 
